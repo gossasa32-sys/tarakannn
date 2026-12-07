@@ -34,3 +34,5 @@
 # Победа
 
 Один из тараканов достиг финиша. На экране появляется надпись «Игрок [Имя] победил!», а гонка останавливается.
+<img width="617" height="350" alt="image" src="https://github.com/user-attachments/assets/b5c9896d-3ee2-4db5-9f01-df31f9a00e5f" />
+
